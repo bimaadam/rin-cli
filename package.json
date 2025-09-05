@@ -1,0 +1,24 @@
+{
+  "name": "rin-cli",
+  "version": "1.0.0",
+  "description": "Rin CLI connected",
+  "main": "index.js",
+  "bin": {
+    "rin": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Bima Adam",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "openai": "^5.19.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1"
+  }
+}
